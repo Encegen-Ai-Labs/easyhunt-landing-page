@@ -128,10 +128,10 @@ export default function Footer({ openDemo }: Props) {
             <ul className="space-y-4 text-gray-400">
               <li className="flex gap-3">
                 <Phone className="w-5 h-5 text-purple-400" />
-                <div>
-                  +91  7030555126 <br />
-                  +91 7030555123   <br />
-                  +91 7030555120
+                <div className="flex flex-col">
+                  <a href="tel:+917030555126" className="hover:underline" aria-label="Call +91 7030555126">+91 7030555126</a>
+                  <a href="tel:+917030555123" className="hover:underline" aria-label="Call +91 7030555123">+91 7030555123</a>
+                  <a href="tel:+917030555120" className="hover:underline" aria-label="Call +91 7030555120">+91 7030555120</a>
                 </div>
               </li>
 

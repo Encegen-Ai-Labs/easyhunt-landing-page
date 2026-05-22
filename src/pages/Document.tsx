@@ -243,7 +243,7 @@ export default function Document() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-24 p-8 md:p-12 rounded-[32px] bg-white/[0.03] border border-white/10 backdrop-blur-xl"
+          className="mb-24 p-8 md:p-12 rounded-[32px] bg-white/[0.03] border border-white/10 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:border-white/20 hover:bg-white/[0.05]"
         >
           <div className="flex items-center gap-4 mb-6">
             <div className="p-3 rounded-2xl bg-white/5 border border-white/10">
@@ -284,8 +284,8 @@ export default function Document() {
 
               <div className="relative z-10 flex items-start gap-5">
                 <div className="mt-1 shrink-0">
-                  <div className="p-3 rounded-2xl bg-purple-500/10 border border-purple-500/20">
-                    <CheckCircle2 className="w-5 h-5 text-purple-400" />
+                  <div className="p-3 rounded-2xl bg-purple-500/10 border border-purple-500/20 group-hover:bg-purple-500/20 group-hover:border-purple-500/40 group-hover:scale-110 transition-all duration-500">
+                    <CheckCircle2 className="w-5 h-5 text-purple-400 group-hover:text-purple-300 transition-colors duration-500" />
                   </div>
                 </div>
 
@@ -305,7 +305,7 @@ export default function Document() {
                       {section.points.map((point, idx) => (
                         <div
                           key={idx}
-                          className="flex items-start gap-3 p-4 rounded-2xl bg-white/[0.03] border border-white/5"
+                          className="flex items-start gap-3 p-4 rounded-2xl bg-white/[0.03] border border-white/5 hover:bg-white/[0.08] hover:border-white/20 hover:scale-105 transition-all duration-300 cursor-pointer"
                         >
                           <div className="w-2 h-2 rounded-full bg-purple-400 mt-2 shrink-0" />
 
